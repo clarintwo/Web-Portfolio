@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mecitas Web Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:linear-gradient(-45deg,#667eea,#764ba2,#6a11cb,#2575fc);
+  background-size:400% 400%;
+  animation:bg 12s ease infinite;
+  color:#fff;
+}
+
+@keyframes bg{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* ===== GLASS CONTAINER ===== */
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:40px auto;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+  padding:40px;
+  box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* ===== HERO ===== */
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.hero-text h1{
+  font-size:3rem;
+}
+.hero-text span{
+  color:#ffe66d;
+}
+.hero-text p{
+  margin:15px 0;
+  font-size:1.2rem;
+}
+
+.hero img{
+  width:220px;
+  border-radius:50%;
+  border:5px solid rgba(255,255,255,0.4);
+  animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-15px)}
+}
+
+/* ===== BUTTON ===== */
+.btn{
+  padding:12px 25px;
+  border:none;
+  background:#ffe66d;
+  color:#333;
+  border-radius:30px;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn:hover{
+  transform:scale(1.05);
+}
+
+/* ===== SECTIONS ===== */
+section{
+  margin-top:50px;
+}
+
+h2{
+  margin-bottom:20px;
+  border-left:5px solid #ffe66d;
+  padding-left:10px;
+}
+
+/* ===== SKILLS ===== */
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+}
+.skill{
+  background:rgba(255,255,255,0.25);
+  padding:10px 20px;
+  margin:8px;
+  border-radius:20px;
+  transition:0.3s;
+}
+.skill:hover{
+  background:#ffe66d;
+  color:#333;
+}
+
+/* ===== PROJECTS ===== */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:rgba(255,255,255,0.2);
+  padding:25px;
+  border-radius:20px;
+  transition:0.4s;
+}
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  background:rgba(255,255,255,0.35);
+}
+
+/* ===== TIMELINE ===== */
+.timeline{
+  border-left:3px solid #ffe66d;
+  padding-left:20px;
+}
+.timeline div{
+  margin-bottom:20px;
+}
+
+/* ===== CONTACT ===== */
+input,textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:10px;
+  outline:none;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center;
+  margin-top:40px;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Carl lorence S. Mecitas</span></h1>
+      <p>I am a <span id="typing"></span></p>
+      <button class="btn">Download Resume</button>
+    </div>
+    <img src="image.png" alt="profile">
+  </div>
+
+  <!-- ABOUT -->
+  
+  <section>
+    <h2>About me</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>achievement</h3>
+        <p>The greatest achievement is reaching third year college.</p>
+      </div>
+      <div class="card">
+        <h3>Project App</h3>
+        <p>Im not sure what app to build but the main goal is to help people with disability.</p>
+      </div>
+      <div class="card">
+        <h3>Interest</h3>
+        <p>Playing online games, sleeping, phones, shoes, and playing basketball</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">PHP</div>
+      <div class="skill">JAVA</div>
+     
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section>
+    <h2>Reflection</h2>
+    <div class="Questions">
+        <div>a. What technologies did you use and why?HTML, more easy to use and user friendly.</div>
+        <div>b. Which parts of the portfolio were easiest for you?looking for designs in AI.</div>
+        <div>c. Which parts were most challenging?fixing the format and looking for the line to insert the image.</div>
+        <div>d. What technologies are you most interested in learning?im interested about computers and how they develop that.</div>
+        <div>e. What kind of applications do you want to build in the future?im not what but i have an idea, that idea is to help people with disability.</div>
+    </div>
+    <section>
+    <h2>Education</h2>
+    <div class="timeline">
+      <div>BSIT- OCCIDENTAL MINDORO STATE COLLEGE</div>
+      <div>STA CRUZ NATIONAL HIGH SCHOOL</div>
+    </div>
+  </section>
+
+
+  </section>
+
+  <footer>
+    <p>© 2026 Carl lorence S. Mecitas | Portfolio</p>
+  </footer>
+
+</div>
+
+<script>
+/* Typing Animation */
+const words=["Student","Web Developer","UI Designer"];
+let i=0,j=0;
+const typing=document.getElementById("typing");
+
+function type(){
+  if(j<words[i].length){
+    typing.innerHTML+=words[i][j];
+    j++;
+    setTimeout(type,120);
+  }else{
+    setTimeout(erase,1000);
+  }
+}
+function erase(){
+  if(j>0){
+    typing.innerHTML=words[i].substring(0,j-1);
+    j--;
+    setTimeout(erase,80);
+  }else{
+    i=(i+1)%words.length;
+    setTimeout(type,500);
+  }
+}
+type();
+</script>
+
+</body>
+</html>
